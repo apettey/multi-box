@@ -9,6 +9,14 @@ This file is generated: every merge to `main` is released automatically, and the
 adds its version section here from the [`changelog/`](changelog/README.md) entries and
 announcements that went into it. Don't edit it by hand; see [AGENTS.md](AGENTS.md).
 
+## [1.3.3] - 2026-12-17
+
+### Pull requests
+
+- deps: Bump System.Speech from 10.0.15 to 11.0.1 (#29)
+
+**Full diff:** https://github.com/apettey/multi-box/compare/v1.3.2...v1.3.3
+
 ## [1.3.2] - 2026-12-17
 
 ### Pull requests
