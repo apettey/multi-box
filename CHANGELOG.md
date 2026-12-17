@@ -9,6 +9,14 @@ This file is generated: every merge to `main` is released automatically, and the
 adds its version section here from the [`changelog/`](changelog/README.md) entries and
 announcements that went into it. Don't edit it by hand; see [AGENTS.md](AGENTS.md).
 
+## [1.3.2] - 2026-12-17
+
+### Pull requests
+
+- deps: Bump the nuget-minor-and-patch group with 2 updates (#28)
+
+**Full diff:** https://github.com/apettey/multi-box/compare/v1.3.1...v1.3.2
+
 ## [1.3.1] - 2026-12-12
 
 ### Pull requests
